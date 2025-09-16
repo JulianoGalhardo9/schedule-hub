@@ -7,16 +7,16 @@ export async function scheduleFetchByDay({ date }) {
     const response = await fetch(`${apiConfig.baseURL}/schedules`);
 
     // Converse para Json.
-    const data = await response.json();
+    const data = await response.json()
 
     // Filtra os agendamentos pelo dia selecionado.
     const dailySchedules = data.filter((schedule) =>
-      dayjs(date).isSame(schedule.when, "day")
-    );
+      dayjs(date).isSame(dayjs(schedule.when), "day")
+    )
 
-    return dailySchedules;
+    return dailySchedules
   } catch (error) {
-    console.log(error);
-    alert("Não foi possível buscar os agendamentos do dia selecionado.");
+    console.log(error)
+    alert("Não foi possível buscar os agendamentos do dia selecionado.")
   }
 }
