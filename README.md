@@ -1,4 +1,4 @@
-**# Haircut Scheduler: Gerenciador de Agendamentos de Corte de Cabelo
+# Haircut Scheduler: Gerenciador de Agendamentos de Corte de Cabelo
 
 ---
 
